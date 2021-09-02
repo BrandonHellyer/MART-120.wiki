@@ -1,0 +1,1 @@
+A GUI is also known as a Graphical User Interface, this helps the user use a pointing device to help get around with a program. This style of programming is called "event-driven programming". A command line is a line code that you are telling the thing you are coding to do the movement. 
